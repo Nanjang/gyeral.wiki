@@ -1,6 +1,11 @@
-Welcome to the gyeral wiki!
+계랄위키
 
-음 여긴 뭘 적으면 좋을지 생각해봅시다
+동료를 배려하는 사람이 됩시다
+
+![](https://github.com/Nanjang/gyeral/blob/master/images/KakaoTalk_20170803_233744906.jpg?raw=true)
+
+사고는 여기서 치시고
+
 
 
 추천자료
