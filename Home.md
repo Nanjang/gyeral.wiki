@@ -6,6 +6,7 @@
 
 사고는 여기서 치시고
 
+1. [링크](https://github.com/Nanjang/gyeral/wiki/Bookmarks)
 
 
 추천자료
